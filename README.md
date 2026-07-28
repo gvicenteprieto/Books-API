@@ -44,22 +44,22 @@ El proyecto sigue una arquitectura limpia en capas:
 
 1. **Clonar el repositorio**:
 
-   ```bash
-   git clone https://github.com/gvicenteprieto/Books-API.git
-   cd Books-API
-      ```
+```bash
+git clone https://github.com/gvicenteprieto/Books-API.git
+cd Books-API
+```
 
 2. **Construir la imagen**:
 
-   ```bash
-   docker build -t books-api -f AppExamen.Backend/Dockerfile .
-      ```
+```bash
+docker build -t books-api -f AppExamen.Backend/Dockerfile .
+```
 
 3. **Ejecutar el contenedor** (ajusta la cadena de conexión según tu entorno):
 
-   ```bash
-   docker run -p 8080:8080 -e CONNECTIONSTRING="Server=host.docker.internal;Port=3307;Database=AppExamen;User=root;Password=Dev!123;TreatTinyAsBoolean=True" books-api
-      ```
+```bash
+docker run -p 8080:8080 -e CONNECTIONSTRING="Server=host.docker.internal;Port=3307;Database=AppExamen;User=root;Password=Dev!123;TreatTinyAsBoolean=True" books-api
+```
 
 4. Abrir http://localhost:8080/swagger para ver la documentación interactiva.
 
@@ -69,18 +69,18 @@ El proyecto sigue una arquitectura limpia en capas:
 
 1. **Restaurar los paquetes**:
 
-  ```bash
-  dotnet restore
-      ```
+```bash
+dotnet restore
+```
 
 2. **Configurar la cadena de conexión** en AppExamen.Backend/appsettings.json (o usa variables de entorno).
 
 3. **Ejecutar el proyecto**:
 
-  ```bash
-  cd AppExamen.Backend
-  dotnet run
-      ```
+```bash
+cd AppExamen.Backend
+dotnet run
+```
 
 4. **Abrir** https://localhost:7054/swagger.
 
@@ -90,9 +90,9 @@ El proyecto sigue una arquitectura limpia en capas:
 
 Ejecutar las pruebas con:
 
-  ```bash
-  dotnet test
-      ```
+```bash
+dotnet test
+```
 
 ---
 
