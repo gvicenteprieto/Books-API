@@ -1,0 +1,37 @@
+# .NET
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.log
+*.tmp
+*.pdb
+*.mdb
+*.cache
+*.deps.json
+*.runtimeconfig.json
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.ide/
+*.sln.docstates
+
+# Docker
+**/Dockerfile
+**/docker-compose.yml
+
+# Node / scripts auxiliares
+generate-summary-universal.mjs
+resumen-proyecto.md
+package-lock.json
+node_modules/
+
+# Entornos y secretos
+.env
+*.local
+*.Development.local
+
+# Otros
+**/Properties/launchSettings.json  

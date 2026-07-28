@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+        <RootNamespace>AppExamen.Infrastructure</RootNamespace>
+    <AssemblyName>AppExamen.Infrastructure</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AppExamen.Abstractions.Interfaces\AppExamen.Abstractions.Interfaces.csproj" />
+    <ProjectReference Include="..\AppExamen.Abstractions.Models\AppExamen.Abstractions.Models.csproj" />
+  </ItemGroup>
+
+</Project>
+
+
+
+
